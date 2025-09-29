@@ -1,4 +1,4 @@
-package com.dbsoft.handler.HandlerModel;
+package com.dbsoft.handler.handler_model;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -11,10 +11,10 @@ import java.time.LocalDateTime;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-public class Exception<E> {
+public class ErrorResponse<E> {
 
     private String path;
-    private int Status;
+    private int status;
     private LocalDateTime timestamp;
     private E message;
 
