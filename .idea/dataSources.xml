@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
-    <data-source source="LOCAL" name="human_resources@localhost" uuid="b3c0defb-129e-4339-a9da-7981dfc1e629">
+    <data-source source="LOCAL" name="humanresourcesdb@localhost" uuid="9ea00651-ad83-4ae8-a54e-bbbdcce95a09">
       <driver-ref>mysql.8</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>com.mysql.cj.jdbc.Driver</jdbc-driver>
-      <jdbc-url>jdbc:mysql://localhost:3306/human_resources</jdbc-url>
+      <jdbc-url>jdbc:mysql://localhost:3306/humanresourcesdb</jdbc-url>
       <jdbc-additional-properties>
         <property name="com.intellij.clouds.kubernetes.db.host.port" />
         <property name="com.intellij.clouds.kubernetes.db.enabled" value="false" />

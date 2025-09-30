@@ -9,7 +9,7 @@ import lombok.*;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name = "salary")
+@Table(name = "salaries")
 public class Salary extends BaseEntity {
 
     @OneToOne

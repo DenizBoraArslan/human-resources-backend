@@ -13,7 +13,7 @@ import lombok.Setter;
 @NoArgsConstructor
 @Getter
 @Setter
-@Table(name = "Employee")
+@Table(name = "employees")
 public class Employee extends BaseEntity {
 
     @OneToOne
