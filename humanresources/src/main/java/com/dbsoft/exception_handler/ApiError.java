@@ -1,4 +1,4 @@
-package com.dbsoft.handler;
+package com.dbsoft.exception_handler;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

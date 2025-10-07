@@ -9,7 +9,7 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 @EnableJpaRepositories("com.dbsoft")
 @EntityScan(basePackages = "com.dbsoft")
 @SpringBootApplication
-@ComponentScan(basePackages = {"com.dbsoft","com.dbsoft.repository"})
+@ComponentScan(basePackages = {"com.dbsoft"})
 public class HumanResourcesApplication {
 
 	public static void main(String[] args) {
