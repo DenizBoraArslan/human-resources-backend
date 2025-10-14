@@ -29,6 +29,7 @@ public class UserMapper {
     public UserDTO toDTO(User user) {
 
         UserDTO userDTO = new UserDTO();
+        userDTO.setId(user.getId());
         userDTO.setUsername(user.getUsername());
         userDTO.setPassword(user.getPassword());
         return userDTO;
