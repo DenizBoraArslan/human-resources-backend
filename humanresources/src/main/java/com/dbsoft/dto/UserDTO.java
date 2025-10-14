@@ -1,6 +1,6 @@
 package com.dbsoft.dto;
 
-import com.dbsoft.enums.Role;
+
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;

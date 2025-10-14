@@ -32,7 +32,11 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public Optional<UserDTO> getUserById(Long id) {
-
         return userRepository.findById(id).map(userMapper::toDTO);
+    }
+
+    @Override
+    public Optional<UserDTO> getUserByUsername(String username) {
+        return userRepository.findByUsername(username).map(userMapper::toDTO);
     }
 }

@@ -13,4 +13,6 @@ public interface UserService {
 
     Optional<UserDTO> getUserById(Long id);
 
+    Optional<UserDTO> getUserByUsername(String username);
+
 }
