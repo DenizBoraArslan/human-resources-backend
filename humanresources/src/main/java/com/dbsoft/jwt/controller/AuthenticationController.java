@@ -9,7 +9,9 @@ import com.dbsoft.exception.ErrorMessage;
 import com.dbsoft.exception.excepiton_enums.ExceptionEnums;
 import com.dbsoft.jwt.service.JwtService;
 import com.dbsoft.mapper.UserMapper;
+import com.dbsoft.model.Employee;
 import com.dbsoft.model.User;
+import com.dbsoft.repository.IEmployeeRepository;
 import com.dbsoft.repository.UserRepository;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -30,6 +32,7 @@ public class AuthenticationController {
     private final UserRepository userRepository;
     private final JwtService jwtService;
     private final UserMapper userMapper;
+    private final IEmployeeRepository employeeRepository;
 
     @PostMapping("/login")
     public ResponseEntity<LoginResponse> login(@RequestBody @Valid UserDTO loginRequest) {
@@ -66,6 +69,11 @@ public class AuthenticationController {
         }
         User user =userMapper.toEntity(request);
         userRepository.save(user);
+
+        Employee employee =new Employee();
+        employee.setUser(user);
+        employeeRepository.save(employee);
+
         return ResponseEntity.ok("user successfully registered");
     }
 

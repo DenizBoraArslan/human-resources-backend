@@ -21,7 +21,7 @@ public class UserDTO {
     private String username;
 
     @NotEmpty(message = "Password must not be empty")
-    @Size(min = 6, message = "Password must be at 6 characters ")
+    @Size(min = 6,max = 6, message = "Password must be at 6 characters ")
     private String password;
 
 
